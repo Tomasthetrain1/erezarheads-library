@@ -18,3 +18,4 @@ This projects aims to collect and present the works of Eraserhead. We their  wor
 This database was developed by Chrisden Tomas, Ronan Rayos, Aldrin Beltran, and Anna Liza Rubio in partial fulfillment of the requirements for the subject ART003: Arts Appreciation (1st Semester, AY 2026–2027) under the guidance of Prof. Adrian Mendizabal.
 
 <!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
+{% include cb/about_the_about.md %} 
